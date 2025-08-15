@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">Lab Booking System</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Login/Register -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="student_id">Student ID</string>
+    <string name="staff_id">Staff ID</string>
+    <string name="role">Role</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Lab Management -->
+    <string name="labs">Labs</string>
+    <string name="lab_name">Lab Name</string>
+    <string name="lab_description">Description</string>
+    <string name="capacity">Capacity</string>
+    <string name="available_slots">Available Slots</string>
+    <string name="book_now">Book Now</string>
+    <string name="search_labs">Search labs...</string>
+    <string name="no_labs_available">No labs available</string>
+
+    <!-- Booking -->
+    <string name="bookings">Bookings</string>
+    <string name="booking_date">Booking Date</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="purpose">Purpose of Booking</string>
+    <string name="attendees">Number of Attendees</string>
+    <string name="submit_booking">Submit Booking</string>
+    <string name="booking_status">Status</string>
+    <string name="pending">Pending</string>
+    <string name="approved">Approved</string>
+    <string name="rejected">Rejected</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="completed">Completed</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="cancel_booking">Cancel Booking</string>
+    <string name="no_bookings">No bookings found</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+    <string name="member_since">Member since</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="manage_labs">Manage Labs</string>
+    <string name="manage_users">Manage Users</string>
+    <string name="settings">Settings</string>
+
+    <!-- Error Messages -->
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_weak_password">Password must be at least 6 characters</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match</string>
+    <string name="error_empty_fields">Please fill in all required fields</string>
+    <string name="error_network">Network error. Please check your connection</string>
+    <string name="error_booking_conflict">Time slot conflicts with existing booking</string>
+    <string name="error_invalid_attendees">Invalid number of attendees</string>
+
+    <!-- Success Messages -->
+    <string name="success_login">Login successful</string>
+    <string name="success_register">Registration successful</string>
+    <string name="success_booking_created">Booking created successfully</string>
+    <string name="success_booking_approved">Booking approved successfully</string>
+    <string name="success_booking_rejected">Booking rejected successfully</string>
+    <string name="success_booking_cancelled">Booking cancelled successfully</string>
+
+    <!-- Dialog -->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+
+    <!-- Time -->
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="evening">Evening</string>
+
+    <!-- Days -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_refresh"
+        android:title="Refresh"
+        android:icon="@drawable/ic_refresh"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_filter"
+        android:title="Filter"
+        android:icon="@drawable/ic_filter"
+        app:showAsAction="ifRoom">
+        <menu>
+            <item
+                android:id="@+id/action_show_all"
+                android:title="Show All Labs" />
+            <item
+                android:id="@+id/action_filter_active"
+                android:title="Active Labs Only" />
+            <item
+                android:id="@+id/action_filter_inactive"
+                android:title="Inactive Labs Only" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sort"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/action_sort_name"
+                android:title="Sort by Name" />
+            <item
+                android:id="@+id/action_sort_capacity"
+                android:title="Sort by Capacity" />
+            <item
+                android:id="@+id/action_sort_created"
+                android:title="Sort by Date Created" />
+        </menu>
+    </item>
+
+</menu>

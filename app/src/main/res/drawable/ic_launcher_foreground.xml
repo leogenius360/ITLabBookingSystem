@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorOnBackground">
+
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12.04,2.5c-0.83,0 -1.5,0.67 -1.5,1.5v6.17L7.96,13.17C7.22,13.91 7,14.93 7,15.96C7,18.19 8.81,20 11.04,20H13c2.23,0 4.04,-1.81 4.04,-4.04c0,-1.03 -0.22,-2.05 -0.96,-2.79L13.54,10.17V4C13.54,3.17 12.87,2.5 12.04,2.5ZM10.04,15.96c0,0.55 0.45,1 1,1s1,-0.45 1,-1s-0.45,-1 -1,-1S10.04,15.41 10.04,15.96ZM12.04,18.5c-0.83,0 -1.5,-0.67 -1.5,-1.5h3C13.54,17.83 12.87,18.5 12.04,18.5Z" />
+
+    <!-- Computer/Monitor shape -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M21,2H3C1.9,2 1,2.9 1,4V16C1,17.1 1.9,18 3,18H10V19H8V21H16V19H14V18H21C22.1,18 23,17.1 23,16V4C23,2.9 22.1,2 21,2ZM21,14H3V4H21V14Z" />
+
+</vector>

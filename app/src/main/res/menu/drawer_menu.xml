@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_labs"
+            android:icon="@drawable/ic_lab"
+            android:title="Labs" />
+
+        <item
+            android:id="@+id/nav_bookings"
+            android:icon="@drawable/ic_badge"
+            android:title="My Bookings" />
+
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="Profile" />
+    </group>
+
+    <item
+        android:id="@+id/nav_admin_items"
+        android:title="Admin"
+        android:visible="false">
+        <menu>
+            <item
+                android:id="@+id/nav_admin_dashboard"
+                android:icon="@drawable/ic_dashboard"
+                android:title="Dashboard"
+                android:visible="false" />
+
+            <item
+                android:id="@+id/nav_manage_bookings"
+                android:icon="@drawable/ic_badge"
+                android:title="Manage Bookings"
+                android:visible="false" />
+
+            <item
+                android:id="@+id/nav_manage_labs"
+                android:icon="@drawable/ic_lab"
+                android:title="Manage Labs"
+                android:visible="false" />
+
+            <item
+                android:id="@+id/nav_manage_users"
+                android:icon="@drawable/ic_manage_users"
+                android:title="Manage Users"
+                android:visible="false" />
+        </menu>
+    </item>
+
+    <item android:title="Other">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Settings" />
+
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

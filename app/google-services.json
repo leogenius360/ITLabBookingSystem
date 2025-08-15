@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "30621891224",
+    "project_id": "test-lab-e6719",
+    "storage_bucket": "test-lab-e6719.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30621891224:android:0e8a223dc068f6dc52eeed",
+        "android_client_info": {
+          "package_name": "com.testlab.itlabbookingsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30621891224-4vb2o78bn5u1852n7j8r9vvl1gi4p4vn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASCWPutb_eWdGGyx0kI_9ODwMMPyoCkrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30621891224-4vb2o78bn5u1852n7j8r9vvl1gi4p4vn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30621891224:android:472a1b38b195387352eeed",
+        "android_client_info": {
+          "package_name": "com.testlab.labbooking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30621891224-4vb2o78bn5u1852n7j8r9vvl1gi4p4vn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASCWPutb_eWdGGyx0kI_9ODwMMPyoCkrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30621891224-4vb2o78bn5u1852n7j8r9vvl1gi4p4vn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
